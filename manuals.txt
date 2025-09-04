@@ -1,0 +1,5 @@
+1. conf.py faylidagi o'zgaruvchilarga kerakli ma'lumotlarni bering!
+2. aiogram 3x va telethon kutubxonalari hamda ffmpeg dasturini o'rnating!
+3. autentifikatsiya.py faylini ishga tushirgan holda DownloadVideo.session faylini yaratib oling!
+4. video nomli papka yarating! U papkaga chatga uzatiladigan videolar saqlanadi.
+5. main.py faylini ishga tushiring!
